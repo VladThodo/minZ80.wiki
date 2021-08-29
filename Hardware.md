@@ -18,7 +18,7 @@ Additionally, the ports of the PIO can be configured as either an input or an ou
 
 ## Parts list
 
-In addition, you'll also need some passive components, such as various resistors and capacitors and preferably a button for resetting the CPU.
+In addition to these, you'll also need some passive components, such as various resistors and capacitors and preferably a button for resetting the CPU.
 
 Main components:
 
@@ -38,3 +38,5 @@ Clock generator and divider:
 Sound amplification:
 
 * LM386 (low voltage audio amplifier)
+
+The main purpose of this list is to help you get an idea on what you'll need. Equivalent components can also be used, there's no need to use specifically these parts. As I've said before, try to understand how your system works instead of blindly following schematics/instructions. As an example, when it comes to the clock, even a 555 timer will do if you don't plan on running your computer at higher speeds.

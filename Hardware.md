@@ -1,0 +1,20 @@
+## Overview
+
+As the name of this project implies, the main component of this computer is the Z80 CPU. However, a CPU cannot function on its own and therefore multiple hardware components are required.
+
+The CPU uses a 32K parallel EEPROM chip (see parts list below) and a 32K SRAM chip (as the name implies, this type of RAM is static and therefore doesn't require refreshing). 
+
+Unlike many CPUs from its era, the Z80 starts executing instructions from address `0x00`, therefore the memory was organized as follows: 
+* `0 - 7fff` ROM
+* `7fff - ffff` RAM
+
+The A15 address line and the `/MRQ` signal are used to control the logic chips responsible for selecting between ROM and RAM. Conveniently, the Z80 has a separate I/O space and a separate signal pin (`/IORQ`) for communicating with I/O devices and therefore the system doesn't require any additional decode logic for I/O addresses.
+
+The I/O is entirely controlled by the Z80 PIO, a parallel input/output device designed by Zilog specifically for their CPU. For simpler setups, there probably exists a way of controlling an LCD display directly form the CPU data bus; however, controlling an LCD directly from the data bus can be difficult and would probably require the LCD to be used in a 4 bit mode.
+
+The PIO chip handles both the LCD and the sound chip and will probably handle the keyboard as well. The sound chip could've been directly connected to the CPU as an I/O device, but that would've required additional I/O decode logic so doing it this way was easier - hardware wise. 
+
+Additionally, the ports of the PIO can be configured as either an input or an output by sending special control words to it, but that will be discussed in detail in the software section.
+
+
+ 

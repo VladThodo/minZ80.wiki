@@ -16,5 +16,25 @@ The PIO chip handles both the LCD and the sound chip and will probably handle th
 
 Additionally, the ports of the PIO can be configured as either an input or an output by sending special control words to it, but that will be discussed in detail in the software section.
 
+## Parts list
 
- 
+In addition, you'll also need some passive components, such as various resistors and capacitors and preferably a button for resetting the CPU.
+
+Main components:
+
+* Z80 CPU (Z84C0008PEC)
+* Z80 PIO (Z84C2006PEC)
+* 32K parallel EEPROM (AT28C256)
+* 32K SRAM (HM62256ALP)
+* SN76489AN (sound chip)
+* SN74HC00N (NAND gate)
+* 74HC04D (hex inverter)
+
+Clock generator and divider:
+
+* 74LS04N (hex inverter)
+* CD4040BE (binary counter)
+
+Sound amplification:
+
+* LM386 (low voltage audio amplifier)

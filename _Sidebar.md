@@ -3,5 +3,5 @@
 > [Overview](https://github.com/VladThodo/minZ80/wiki/Hardware#overview) <br>
 > [Parts list](https://github.com/VladThodo/minZ80/wiki/Hardware#parts-list) <br>
 ### [Software](https://github.com/VladThodo/minZ80/wiki/Software)
-> [Overview](https://github.com/VladThodo/minZ80/wiki/Software#Overview)
+> [Overview](https://github.com/VladThodo/minZ80/wiki/Software#Overview) <br>
 > [Initialization](https://github.com/VladThodo/minZ80/wiki/Software#Initialization)

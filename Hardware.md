@@ -40,3 +40,11 @@ Sound amplification:
 * LM386 (low voltage audio amplifier)
 
 The main purpose of this list is to help you get an idea on what you'll need. Equivalent components can also be used, there's no need to use specifically these parts. As I've said before, try to understand how your system works instead of blindly following schematics/instructions. As an example, when it comes to the clock, even a 555 timer will do if you don't plan on running your computer at higher speeds.
+
+## Schematics
+
+The schematics of the system are available in the schematic directory. More information on how the memory switching works can also be found in the `README` file that's located in the same directory.
+<br>
+The main schematic includes the main components of the system: CPU, ROM, RAM and PIO. As stated before, the PIO is responsible for all communications between the CPU and sound chip/LCD. A schematic for those connections will be provided later. 
+<br>
+The clock schematic can be replaced with any sort of circuit that can generate a square wave (even a button). Personally, when I first began testing this system I was using an Arduino and some simple code to generate a square wave. ICs like the 555 timer will also work just fine.
